@@ -1,0 +1,298 @@
+CHECKS, qudit-codes-lean, started Tue Dec 15 10:35:10 PST 2026
+Lean: Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+== 1. lake env lean Axioms.lean ==
+'SingerLine.line_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.dmin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.line_logical_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.dmin_le_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.line_logical_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.dmin_le_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.line_logical_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.dmin_le_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.line_logical_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.dmin_le_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.line_logical_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingerLine.Inst.dmin_le_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== 2. lake env lean --run tools/CompareStatements.lean $(cat tools/compare_names.txt) ==
+comparing Challenge (statements) with Solution (proofs)
+SingerLine.line_logical: type identical in Challenge and Solution: true
+SingerLine.line_logical: 962 constants in the statement's closure, 0 differ
+SingerLine.line_logical: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.IsLogical, SingerLine.N, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.line_logical: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.line_logical: placeholder in Challenge uses sorryAx: true
+SingerLine.dmin_le: type identical in Challenge and Solution: true
+SingerLine.dmin_le: 964 constants in the statement's closure, 0 differ
+SingerLine.dmin_le: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.IsLogical, SingerLine.N, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.dmin_le: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.dmin_le: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.line_logical_3: type identical in Challenge and Solution: true
+SingerLine.Inst.line_logical_3: 929 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_3: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E3, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E3._proof_3, SingerLine.Inst.Q3, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q3._proof_2, SingerLine.Inst.Q3._proof_3, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.line_logical_3: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_3: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.dmin_le_3: type identical in Challenge and Solution: true
+SingerLine.Inst.dmin_le_3: 931 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_3: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E3, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E3._proof_3, SingerLine.Inst.Q3, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q3._proof_2, SingerLine.Inst.Q3._proof_3, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.dmin_le_3: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_3: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.line_logical_5: type identical in Challenge and Solution: true
+SingerLine.Inst.line_logical_5: 935 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_5: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E5, SingerLine.Inst.E5._proof_1, SingerLine.Inst.E5._proof_2, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E5._proof_4, SingerLine.Inst.E5._proof_5, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q5, SingerLine.Inst.Q5._proof_1, SingerLine.Inst.Q5._proof_2, SingerLine.Inst.Q5._proof_3, SingerLine.Inst.Q5._proof_4, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.line_logical_5: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_5: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.dmin_le_5: type identical in Challenge and Solution: true
+SingerLine.Inst.dmin_le_5: 937 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_5: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E5, SingerLine.Inst.E5._proof_1, SingerLine.Inst.E5._proof_2, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E5._proof_4, SingerLine.Inst.E5._proof_5, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q5, SingerLine.Inst.Q5._proof_1, SingerLine.Inst.Q5._proof_2, SingerLine.Inst.Q5._proof_3, SingerLine.Inst.Q5._proof_4, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.dmin_le_5: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_5: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.line_logical_7: type identical in Challenge and Solution: true
+SingerLine.Inst.line_logical_7: 937 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_7: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E7, SingerLine.Inst.E7._proof_1, SingerLine.Inst.E7._proof_2, SingerLine.Inst.E7._proof_3, SingerLine.Inst.E7._proof_4, SingerLine.Inst.E7._proof_5, SingerLine.Inst.E7._proof_6, SingerLine.Inst.E7._proof_7, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q3._proof_3, SingerLine.Inst.Q7, SingerLine.Inst.Q7._proof_1, SingerLine.Inst.Q7._proof_2, SingerLine.Inst.Q7._proof_3, SingerLine.Inst.Q7._proof_4, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.line_logical_7: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_7: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.dmin_le_7: type identical in Challenge and Solution: true
+SingerLine.Inst.dmin_le_7: 939 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_7: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E7, SingerLine.Inst.E7._proof_1, SingerLine.Inst.E7._proof_2, SingerLine.Inst.E7._proof_3, SingerLine.Inst.E7._proof_4, SingerLine.Inst.E7._proof_5, SingerLine.Inst.E7._proof_6, SingerLine.Inst.E7._proof_7, SingerLine.Inst.Q3._proof_1, SingerLine.Inst.Q3._proof_3, SingerLine.Inst.Q7, SingerLine.Inst.Q7._proof_1, SingerLine.Inst.Q7._proof_2, SingerLine.Inst.Q7._proof_3, SingerLine.Inst.Q7._proof_4, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.dmin_le_7: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_7: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.line_logical_11: type identical in Challenge and Solution: true
+SingerLine.Inst.line_logical_11: 947 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_11: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E11, SingerLine.Inst.E11._proof_1, SingerLine.Inst.E11._proof_10, SingerLine.Inst.E11._proof_2, SingerLine.Inst.E11._proof_3, SingerLine.Inst.E11._proof_4, SingerLine.Inst.E11._proof_5, SingerLine.Inst.E11._proof_6, SingerLine.Inst.E11._proof_7, SingerLine.Inst.E11._proof_8, SingerLine.Inst.E11._proof_9, SingerLine.Inst.E5._proof_1, SingerLine.Inst.E5._proof_5, SingerLine.Inst.E7._proof_7, SingerLine.Inst.Q11, SingerLine.Inst.Q11._proof_1, SingerLine.Inst.Q11._proof_2, SingerLine.Inst.Q11._proof_3, SingerLine.Inst.Q11._proof_4, SingerLine.Inst.Q11._proof_5, SingerLine.Inst.Q11._proof_6, SingerLine.Inst.Q11._proof_7, SingerLine.Inst.Q11._proof_8, SingerLine.Inst.Q11._proof_9, SingerLine.Inst.Q3._proof_3, SingerLine.Inst.Q5._proof_3, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.line_logical_11: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_11: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.dmin_le_11: type identical in Challenge and Solution: true
+SingerLine.Inst.dmin_le_11: 949 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_11: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E11, SingerLine.Inst.E11._proof_1, SingerLine.Inst.E11._proof_10, SingerLine.Inst.E11._proof_2, SingerLine.Inst.E11._proof_3, SingerLine.Inst.E11._proof_4, SingerLine.Inst.E11._proof_5, SingerLine.Inst.E11._proof_6, SingerLine.Inst.E11._proof_7, SingerLine.Inst.E11._proof_8, SingerLine.Inst.E11._proof_9, SingerLine.Inst.E5._proof_1, SingerLine.Inst.E5._proof_5, SingerLine.Inst.E7._proof_7, SingerLine.Inst.Q11, SingerLine.Inst.Q11._proof_1, SingerLine.Inst.Q11._proof_2, SingerLine.Inst.Q11._proof_3, SingerLine.Inst.Q11._proof_4, SingerLine.Inst.Q11._proof_5, SingerLine.Inst.Q11._proof_6, SingerLine.Inst.Q11._proof_7, SingerLine.Inst.Q11._proof_8, SingerLine.Inst.Q11._proof_9, SingerLine.Inst.Q3._proof_3, SingerLine.Inst.Q5._proof_3, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.dmin_le_11: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_11: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.line_logical_13: type identical in Challenge and Solution: true
+SingerLine.Inst.line_logical_13: 949 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_13: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E11._proof_4, SingerLine.Inst.E11._proof_6, SingerLine.Inst.E11._proof_7, SingerLine.Inst.E13, SingerLine.Inst.E13._proof_1, SingerLine.Inst.E13._proof_2, SingerLine.Inst.E13._proof_3, SingerLine.Inst.E13._proof_4, SingerLine.Inst.E13._proof_5, SingerLine.Inst.E13._proof_6, SingerLine.Inst.E13._proof_7, SingerLine.Inst.E13._proof_8, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E7._proof_1, SingerLine.Inst.Q11._proof_2, SingerLine.Inst.Q11._proof_4, SingerLine.Inst.Q13, SingerLine.Inst.Q13._proof_1, SingerLine.Inst.Q13._proof_2, SingerLine.Inst.Q13._proof_3, SingerLine.Inst.Q13._proof_4, SingerLine.Inst.Q13._proof_5, SingerLine.Inst.Q13._proof_6, SingerLine.Inst.Q13._proof_7, SingerLine.Inst.Q13._proof_8, SingerLine.Inst.Q3._proof_1, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.gen, SingerLine.indL, SingerLine.lineOp, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.line_logical_13: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_13: placeholder in Challenge uses sorryAx: true
+SingerLine.Inst.dmin_le_13: type identical in Challenge and Solution: true
+SingerLine.Inst.dmin_le_13: 951 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_13: of these, declared in Challenge itself: #[SingerLine.Hx, SingerLine.Hz, SingerLine.Inst.E11._proof_4, SingerLine.Inst.E11._proof_6, SingerLine.Inst.E11._proof_7, SingerLine.Inst.E13, SingerLine.Inst.E13._proof_1, SingerLine.Inst.E13._proof_2, SingerLine.Inst.E13._proof_3, SingerLine.Inst.E13._proof_4, SingerLine.Inst.E13._proof_5, SingerLine.Inst.E13._proof_6, SingerLine.Inst.E13._proof_7, SingerLine.Inst.E13._proof_8, SingerLine.Inst.E3._proof_1, SingerLine.Inst.E3._proof_2, SingerLine.Inst.E5._proof_3, SingerLine.Inst.E7._proof_1, SingerLine.Inst.Q11._proof_2, SingerLine.Inst.Q11._proof_4, SingerLine.Inst.Q13, SingerLine.Inst.Q13._proof_1, SingerLine.Inst.Q13._proof_2, SingerLine.Inst.Q13._proof_3, SingerLine.Inst.Q13._proof_4, SingerLine.Inst.Q13._proof_5, SingerLine.Inst.Q13._proof_6, SingerLine.Inst.Q13._proof_7, SingerLine.Inst.Q13._proof_8, SingerLine.Inst.Q3._proof_1, SingerLine.IsLogical, SingerLine.Pauli, SingerLine.centralizer, SingerLine.circ, SingerLine.dmin, SingerLine.gen, SingerLine.stabilizer, SingerLine.symp, SingerLine.weight]
+SingerLine.Inst.dmin_le_13: axioms used by the proof in Solution: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_13: placeholder in Challenge uses sorryAx: true
+RESULT: PASS
+real 77.17
+user 15.91
+sys 24.86
+exit 0
+
+== 3. lake env lean --run tools/ModuleAxioms.lean QuditCodes.T1_general.Proof QuditCodes.T1_instances.Proof QuditCodes.T2_shift.Proof QuditCodes.T3_theorem6.Proof ==
+== module QuditCodes.T1_general.Proof: 18 theorems declared in it
+SingerLine.A_mulVec_indL: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.congr_simp: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hz.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.M_mulVec_one: #[Classical.choice, Quot.sound, propext]
+SingerLine.card_row_line: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ_mul_comm: #[Classical.choice, Quot.sound, propext]
+SingerLine.dmin_le: #[Classical.choice, Quot.sound, propext]
+SingerLine.gen.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.indL.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_mem_centralizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_not_mem_stabilizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.line_logical: #[Classical.choice, Quot.sound, propext]
+SingerLine.symp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.vecMul_indL_M: #[Classical.choice, Quot.sound, propext]
+SingerLine.weight_lineOp: #[Classical.choice, Quot.sound, propext]
+== module QuditCodes.T1_general.Proof: 18 of 18 theorems use only propext, Quot.sound, Classical.choice (or fewer)
+== module QuditCodes.T1_instances.Proof: 53 theorems declared in it
+SingerLine.A_mulVec_indL: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.congr_simp: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hz.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_11: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_13: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_3: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_5: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact11: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact13: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact3: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact5: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hE11: #[Quot.sound, propext]
+SingerLine.Inst.hE13: #[Quot.sound, propext]
+SingerLine.Inst.hE3: #[Quot.sound, propext]
+SingerLine.Inst.hE5: #[Quot.sound, propext]
+SingerLine.Inst.hE7: #[Quot.sound, propext]
+SingerLine.Inst.hN11: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hN13: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hN3: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hN5: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hN7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hQ11: #[Quot.sound, propext]
+SingerLine.Inst.hQ13: #[Quot.sound, propext]
+SingerLine.Inst.hQ3: #[Quot.sound, propext]
+SingerLine.Inst.hQ5: #[Quot.sound, propext]
+SingerLine.Inst.hQ7: #[Quot.sound, propext]
+SingerLine.Inst.hdiff11: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hdiff13: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hdiff3: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hdiff5: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hdiff7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_11: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_13: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_3: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_5: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_7: #[Classical.choice, Quot.sound, propext]
+SingerLine.M_mulVec_one: #[Classical.choice, Quot.sound, propext]
+SingerLine.card_row_line: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ_mul_comm: #[Classical.choice, Quot.sound, propext]
+SingerLine.dmin_le: #[Classical.choice, Quot.sound, propext]
+SingerLine.gen.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.indL.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_mem_centralizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_not_mem_stabilizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.line_logical: #[Classical.choice, Quot.sound, propext]
+SingerLine.symp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.vecMul_indL_M: #[Classical.choice, Quot.sound, propext]
+SingerLine.weight_lineOp: #[Classical.choice, Quot.sound, propext]
+== module QuditCodes.T1_instances.Proof: 53 of 53 theorems use only propext, Quot.sound, Classical.choice (or fewer)
+== module QuditCodes.T2_shift.Proof: 36 theorems declared in it
+SingerLine.A_mulVec_indL: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.congr_simp: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx_shift: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hz.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_Q72_eq_8_of_rooted: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.fact7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hE7: #[Quot.sound, propext]
+SingerLine.Inst.hN7: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.hQ7: #[Quot.sound, propext]
+SingerLine.Inst.hdiff7: #[Classical.choice, Quot.sound, propext]
+SingerLine.M_mulVec_one: #[Classical.choice, Quot.sound, propext]
+SingerLine.card_row_line: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ_mul_comm: #[Classical.choice, Quot.sound, propext]
+SingerLine.circ_shift: #[Classical.choice, Quot.sound, propext]
+SingerLine.dmin_le: #[Classical.choice, Quot.sound, propext]
+SingerLine.dot_shift: #[Classical.choice, Quot.sound, propext]
+SingerLine.gen.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.indL.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_mem_centralizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.lineOp_not_mem_stabilizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.line_logical: #[Classical.choice, Quot.sound, propext]
+SingerLine.rooted_suffices: #[Classical.choice, Quot.sound, propext]
+SingerLine.shift.eq_1: #[Quot.sound, propext]
+SingerLine.shiftV.eq_1: #[Quot.sound, propext]
+SingerLine.shiftV_vecMul: #[Classical.choice, Quot.sound, propext]
+SingerLine.shiftV_vecMul_Hx: #[Classical.choice, Quot.sound, propext]
+SingerLine.shift_centralizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.shift_logical: #[Classical.choice, Quot.sound, propext]
+SingerLine.shift_stabilizer: #[Classical.choice, Quot.sound, propext]
+SingerLine.symp.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.vecMul_indL_M: #[Classical.choice, Quot.sound, propext]
+SingerLine.weight_lineOp: #[Classical.choice, Quot.sound, propext]
+SingerLine.weight_shift: #[Classical.choice, Quot.sound, propext]
+== module QuditCodes.T2_shift.Proof: 36 of 36 theorems use only propext, Quot.sound, Classical.choice (or fewer)
+== module QuditCodes.T3_theorem6.Proof: 17 theorems declared in it
+SingerLine.Counter.Q32_counterexample: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q32_dmin_lt: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q33_counterexample: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q33_dmin_lt: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v32_cent: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v32_w32: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v32_weight: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v33_cent: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v33_w33: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.v33_weight: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.w32_cent: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.w33_cent: #[Classical.choice, Quot.sound, propext]
+SingerLine.Hx.congr_simp: #[Classical.choice, Quot.sound, propext]
+SingerLine.gen.eq_1: #[Classical.choice, Quot.sound, propext]
+SingerLine.logical_of_witness: #[Classical.choice, Quot.sound, propext]
+SingerLine.stab_orth: #[Classical.choice, Quot.sound, propext]
+SingerLine.symp.eq_1: #[Classical.choice, Quot.sound, propext]
+== module QuditCodes.T3_theorem6.Proof: 17 of 17 theorems use only propext, Quot.sound, Classical.choice (or fewer)
+RESULT: PASS
+real 128.90
+user 31.90
+sys 44.71
+exit 0
+
+== 4. search of the Lean sources (outside .lake) ==
+command: grep -rn -E 'native_decide|sorry|unsafe|implemented_by|extern|ofReduceBool|^\s*axiom |debug.skipKernelTC|set_option.*(kernel|maxRecDepth|maxHeartbeats)' --include=*.lean . (excluding .lake)
+./tools/CompareStatements.lean:19:It does not replay proofs through a kernel; `lake build` and the external checkers do that.
+./tools/CompareStatements.lean:101:public unsafe def main (args0 : List String) : IO UInt32 := do
+./tools/CompareStatements.lean:145:    IO.println s!"{thm}: placeholder in {cmod} uses sorryAx: {call.contains ``sorryAx}"
+./tools/ModuleAxioms.lean:12:axiom other than `propext`, `Quot.sound` and `Classical.choice`. It is a companion to the
+./tools/ModuleAxioms.lean:24:public unsafe def main (args : List String) : IO UInt32 := do
+./QuditCodes/T2_shift/Statement.lean:3:Statement only (proofs are sorry). Definitions identical to Proof.lean.
+./QuditCodes/T2_shift/Statement.lean:65:    (hv : IsLogical p E Q v) : IsLogical p E Q (shift t v) := sorry
+./QuditCodes/T2_shift/Statement.lean:66:lemma weight_shift {p : ℕ} (t : ZMod n) (v : Pauli n p) : weight (shift t v) = weight v := sorry
+./QuditCodes/T2_shift/Statement.lean:69:    ∀ v : Pauli n p, IsLogical p E Q v → w ≤ weight v := sorry
+./QuditCodes/T2_shift/Statement.lean:76:    dmin 7 E7 Q7 = 8 := sorry
+./QuditCodes/T1_instances/Statement.lean:3:Statement only (proofs are sorry). Definitions identical to Proof.lean.
+./QuditCodes/T1_instances/Statement.lean:68:theorem line_logical_3 : IsLogical 3 E3 Q3 (lineOp 3 E3) ∧ weight (lineOp 3 E3) = 3 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:69:theorem dmin_le_3 : dmin 3 E3 Q3 ≤ 3 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:73:theorem line_logical_5 : IsLogical 5 E5 Q5 (lineOp 5 E5) ∧ weight (lineOp 5 E5) = 5 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:74:theorem dmin_le_5 : dmin 5 E5 Q5 ≤ 5 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:78:theorem line_logical_7 : IsLogical 7 E7 Q7 (lineOp 7 E7) ∧ weight (lineOp 7 E7) = 7 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:79:theorem dmin_le_7 : dmin 7 E7 Q7 ≤ 7 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:83:theorem line_logical_11 : IsLogical 11 E11 Q11 (lineOp 11 E11) ∧ weight (lineOp 11 E11) = 11 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:84:theorem dmin_le_11 : dmin 11 E11 Q11 ≤ 11 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:88:theorem line_logical_13 : IsLogical 13 E13 Q13 (lineOp 13 E13) ∧ weight (lineOp 13 E13) = 13 + 1 := sorry
+./QuditCodes/T1_instances/Statement.lean:89:theorem dmin_le_13 : dmin 13 E13 Q13 ≤ 13 + 1 := sorry
+./QuditCodes/T3_theorem6/Statement.lean:3:Statement only (proofs are sorry). Definitions identical to Proof.lean.
+./QuditCodes/T3_theorem6/Statement.lean:68:theorem Q32_counterexample : IsLogical 3 E32 Q32 v32 ∧ weight v32 = 3 ∧ weight v32 < 3 + 1 := sorry
+./QuditCodes/T3_theorem6/Statement.lean:69:theorem Q32_dmin_lt : dmin 3 E32 Q32 < 3 + 1 := sorry
+./QuditCodes/T3_theorem6/Statement.lean:70:theorem Q33_counterexample : IsLogical 3 E33 Q33 v33 ∧ weight v33 = 2 ∧ weight v33 < 3 + 1 := sorry
+./QuditCodes/T3_theorem6/Statement.lean:71:theorem Q33_dmin_lt : dmin 3 E33 Q33 < 3 + 1 := sorry
+./QuditCodes/T1_general/Statement.lean:3:Statement only (proofs are sorry). Definitions identical to Proof.lean.
+./QuditCodes/T1_general/Statement.lean:65:    IsLogical p E Q (lineOp p E) ∧ weight (lineOp p E) = p + 1 := sorry
+./QuditCodes/T1_general/Statement.lean:70:    dmin p E Q ≤ p + 1 := sorry
+./Challenge.lean:8:Statements only (proofs are `sorry`). The definitions and the two general theorems are copied from
+./Challenge.lean:82:    IsLogical p E Q (lineOp p E) ∧ weight (lineOp p E) = p + 1 := sorry
+./Challenge.lean:87:    dmin p E Q ≤ p + 1 := sorry
+./Challenge.lean:95:theorem line_logical_3 : IsLogical 3 E3 Q3 (lineOp 3 E3) ∧ weight (lineOp 3 E3) = 3 + 1 := sorry
+./Challenge.lean:96:theorem dmin_le_3 : dmin 3 E3 Q3 ≤ 3 + 1 := sorry
+./Challenge.lean:100:theorem line_logical_5 : IsLogical 5 E5 Q5 (lineOp 5 E5) ∧ weight (lineOp 5 E5) = 5 + 1 := sorry
+./Challenge.lean:101:theorem dmin_le_5 : dmin 5 E5 Q5 ≤ 5 + 1 := sorry
+./Challenge.lean:105:theorem line_logical_7 : IsLogical 7 E7 Q7 (lineOp 7 E7) ∧ weight (lineOp 7 E7) = 7 + 1 := sorry
+./Challenge.lean:106:theorem dmin_le_7 : dmin 7 E7 Q7 ≤ 7 + 1 := sorry
+./Challenge.lean:110:theorem line_logical_11 : IsLogical 11 E11 Q11 (lineOp 11 E11) ∧ weight (lineOp 11 E11) = 11 + 1 := sorry
+./Challenge.lean:111:theorem dmin_le_11 : dmin 11 E11 Q11 ≤ 11 + 1 := sorry
+./Challenge.lean:115:theorem line_logical_13 : IsLogical 13 E13 Q13 (lineOp 13 E13) ∧ weight (lineOp 13 E13) = 13 + 1 := sorry
+./Challenge.lean:116:theorem dmin_le_13 : dmin 13 E13 Q13 ≤ 13 + 1 := sorry
+(end of search output)
+
+== 5. lake comparator --config comparator-qudit-codes.json (the registry's checker) ==
+error: `lake comparator` sandboxes the code it checks with `bwrap`, which needs Linux namespaces.
+exit 2
+
+== 6. lake env leanexport Solution -- <the compared theorems> > solution.ndjson ==
+real 10.05
+user 3.16
+sys 4.78
+exit 0; size 26594547 bytes; sha256 83c20b5ca621312256a4d6959d2c8cf44c56f80aa724fd10194ec186b71dcd0c
+
+== 7. con-ron --verified solution.ndjson ==
+con-ron: accepted 6577 declarations (--verified)
+real 2.37
+user 7.03
+sys 0.24
+exit 0
+
+== 8. nanoda_bin (only propext, Classical.choice, Quot.sound permitted; unpermitted axioms a hard error) ==
+Checked 7265 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+real 6.77
+user 6.50
+sys 0.25
+exit 0
+
+finished Tue Dec 15 10:39:15 PST 2026

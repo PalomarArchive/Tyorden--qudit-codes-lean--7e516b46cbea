@@ -1,0 +1,25 @@
+FOLLOW-UP to extra_checks.log: SingerLine.Inst.dmin_Q72_eq_8_of_rooted (file QuditCodes/T2_shift; not part of the registry submission), run Tue Dec 15 10:43:00 PST 2026
+
+extra_checks.log reports that the type of this theorem in QuditCodes/T2_shift/Statement.lean is not syntactically identical to its type in QuditCodes/T2_shift/Proof.lean, although the two source lines are the same text. Cause: Proof.lean declares, just before the theorem, the instance SingerLine.Inst.fact7 : Fact (Nat.Prime 7); Statement.lean does not. So inside the hypothesis hroot the semiring structure of ZMod 7 is reached through Field (ZMod 7) in Proof.lean and through ZMod.commRing 7 in Statement.lean. Every other constant is identical (0 of 939 differ).
+
+Test: the file below erases fact7, states the theorem again (its pp.all type is then character for character the type in Statement.lean, compared with diff), and proves it with `exact` from the theorem of Proof.lean. `exact` succeeds only if the kernel finds the two types definitionally equal.
+
+---- file q72_defeq.lean ----
+import QuditCodes.T2_shift.Proof
+open SingerLine SingerLine.Inst
+-- With the instance `fact7` erased, the statement elaborates as in Statement.lean
+-- (ZMod 7 reached through ZMod.commRing). `exact` with the proved theorem succeeds only if
+-- that type is definitionally equal to the type proved in Proof.lean.
+attribute [-instance] SingerLine.Inst.fact7 in
+theorem stmt_form
+    (hroot : ∀ v : Pauli 57 7, IsLogical 7 E7 Q7 v → (v.1 0 ≠ 0 ∨ v.2 0 ≠ 0) → 8 ≤ weight v) :
+    dmin 7 E7 Q7 = 8 := by
+  exact dmin_Q72_eq_8_of_rooted hroot
+set_option pp.all true in
+#check @stmt_form
+#print axioms stmt_form
+---- lake env lean q72_defeq.lean: exit 0; last line of output ----
+'stmt_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+---- diff of the pp.all types (Statement.lean's theorem against stmt_form, names masked): no difference ----
+
+Conclusion: the Statement-file form of the theorem is proved too, by the Proof file's theorem, with the same three axioms.

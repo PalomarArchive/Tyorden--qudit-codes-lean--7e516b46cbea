@@ -1,0 +1,188 @@
+EXTRA CHECKS (record statement files against proof files; outside checkers on every proof module), qudit-codes-lean, started Tue Dec 15 10:39:58 PST 2026
+
+######## QuditCodes.T1_general.Statement against QuditCodes.T1_general.Proof (2 theorems)
+== lake env lean --run tools/CompareStatements.lean --challenge QuditCodes.T1_general.Statement --solution QuditCodes.T1_general.Proof <the 2 theorems> ==
+comparing QuditCodes.T1_general.Statement (statements) with QuditCodes.T1_general.Proof (proofs)
+SingerLine.line_logical: type identical in QuditCodes.T1_general.Statement and QuditCodes.T1_general.Proof: true
+SingerLine.line_logical: 962 constants in the statement's closure, 0 differ
+SingerLine.line_logical: axioms used by the proof in QuditCodes.T1_general.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.line_logical: placeholder in QuditCodes.T1_general.Statement uses sorryAx: true
+SingerLine.dmin_le: type identical in QuditCodes.T1_general.Statement and QuditCodes.T1_general.Proof: true
+SingerLine.dmin_le: 964 constants in the statement's closure, 0 differ
+SingerLine.dmin_le: axioms used by the proof in QuditCodes.T1_general.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.dmin_le: placeholder in QuditCodes.T1_general.Statement uses sorryAx: true
+RESULT: PASS
+real 15.91
+exit 0
+== lake env leanexport QuditCodes.T1_general.Proof -- <the 2 theorems> ==
+real 7.25
+user 3.45
+sys 3.88
+exit 0; size 26265607 bytes
+== con-ron --verified ==
+con-ron: accepted 6386 declarations (--verified)
+real 0.48
+user 1.29
+sys 0.03
+exit 0
+== nanoda_bin (only propext, Classical.choice, Quot.sound permitted; unpermitted axioms a hard error) ==
+Checked 7070 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+real 1.20
+user 1.18
+sys 0.01
+exit 0
+
+######## QuditCodes.T1_instances.Statement against QuditCodes.T1_instances.Proof (10 theorems)
+== lake env lean --run tools/CompareStatements.lean --challenge QuditCodes.T1_instances.Statement --solution QuditCodes.T1_instances.Proof <the 10 theorems> ==
+comparing QuditCodes.T1_instances.Statement (statements) with QuditCodes.T1_instances.Proof (proofs)
+SingerLine.Inst.line_logical_3: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.line_logical_3: 929 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_3: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_3: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.dmin_le_3: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.dmin_le_3: 931 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_3: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_3: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.line_logical_5: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.line_logical_5: 935 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_5: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_5: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.dmin_le_5: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.dmin_le_5: 937 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_5: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_5: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.line_logical_7: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.line_logical_7: 937 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_7: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_7: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.dmin_le_7: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.dmin_le_7: 939 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_7: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_7: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.line_logical_11: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.line_logical_11: 947 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_11: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_11: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.dmin_le_11: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.dmin_le_11: 949 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_11: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_11: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.line_logical_13: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.line_logical_13: 949 constants in the statement's closure, 0 differ
+SingerLine.Inst.line_logical_13: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.line_logical_13: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+SingerLine.Inst.dmin_le_13: type identical in QuditCodes.T1_instances.Statement and QuditCodes.T1_instances.Proof: true
+SingerLine.Inst.dmin_le_13: 951 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_le_13: axioms used by the proof in QuditCodes.T1_instances.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_le_13: placeholder in QuditCodes.T1_instances.Statement uses sorryAx: true
+RESULT: PASS
+real 22.57
+exit 0
+== lake env leanexport QuditCodes.T1_instances.Proof -- <the 10 theorems> ==
+real 6.42
+user 2.83
+sys 3.55
+exit 0; size 26584452 bytes
+== con-ron --verified ==
+con-ron: accepted 6577 declarations (--verified)
+real 2.56
+user 7.57
+sys 0.27
+exit 0
+== nanoda_bin (only propext, Classical.choice, Quot.sound permitted; unpermitted axioms a hard error) ==
+Checked 7265 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+real 7.22
+user 6.93
+sys 0.23
+exit 0
+
+######## QuditCodes.T2_shift.Statement against QuditCodes.T2_shift.Proof (4 theorems)
+== lake env lean --run tools/CompareStatements.lean --challenge QuditCodes.T2_shift.Statement --solution QuditCodes.T2_shift.Proof <the 4 theorems> ==
+comparing QuditCodes.T2_shift.Statement (statements) with QuditCodes.T2_shift.Proof (proofs)
+SingerLine.shift_logical: type identical in QuditCodes.T2_shift.Statement and QuditCodes.T2_shift.Proof: true
+SingerLine.shift_logical: 855 constants in the statement's closure, 0 differ
+SingerLine.shift_logical: axioms used by the proof in QuditCodes.T2_shift.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.shift_logical: placeholder in QuditCodes.T2_shift.Statement uses sorryAx: true
+SingerLine.weight_shift: type identical in QuditCodes.T2_shift.Statement and QuditCodes.T2_shift.Proof: true
+SingerLine.weight_shift: 798 constants in the statement's closure, 0 differ
+SingerLine.weight_shift: axioms used by the proof in QuditCodes.T2_shift.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.weight_shift: placeholder in QuditCodes.T2_shift.Statement uses sorryAx: true
+SingerLine.rooted_suffices: type identical in QuditCodes.T2_shift.Statement and QuditCodes.T2_shift.Proof: true
+SingerLine.rooted_suffices: 871 constants in the statement's closure, 0 differ
+SingerLine.rooted_suffices: axioms used by the proof in QuditCodes.T2_shift.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.rooted_suffices: placeholder in QuditCodes.T2_shift.Statement uses sorryAx: true
+FAIL SingerLine.Inst.dmin_Q72_eq_8_of_rooted: the type differs between Challenge and Solution
+SingerLine.Inst.dmin_Q72_eq_8_of_rooted: type identical in QuditCodes.T2_shift.Statement and QuditCodes.T2_shift.Proof: false
+SingerLine.Inst.dmin_Q72_eq_8_of_rooted: 939 constants in the statement's closure, 0 differ
+SingerLine.Inst.dmin_Q72_eq_8_of_rooted: axioms used by the proof in QuditCodes.T2_shift.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Inst.dmin_Q72_eq_8_of_rooted: placeholder in QuditCodes.T2_shift.Statement uses sorryAx: true
+RESULT: FAIL
+real 18.88
+exit 1
+== lake env leanexport QuditCodes.T2_shift.Proof -- <the 4 theorems> ==
+real 6.49
+user 3.08
+sys 3.39
+exit 0; size 27013643 bytes
+== con-ron --verified ==
+con-ron: accepted 6605 declarations (--verified)
+real 0.67
+user 1.58
+sys 0.04
+exit 0
+== nanoda_bin (only propext, Classical.choice, Quot.sound permitted; unpermitted axioms a hard error) ==
+Checked 7307 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+real 1.27
+user 1.23
+sys 0.02
+exit 0
+
+######## QuditCodes.T3_theorem6.Statement against QuditCodes.T3_theorem6.Proof (4 theorems)
+== lake env lean --run tools/CompareStatements.lean --challenge QuditCodes.T3_theorem6.Statement --solution QuditCodes.T3_theorem6.Proof <the 4 theorems> ==
+comparing QuditCodes.T3_theorem6.Statement (statements) with QuditCodes.T3_theorem6.Proof (proofs)
+SingerLine.Counter.Q32_counterexample: type identical in QuditCodes.T3_theorem6.Statement and QuditCodes.T3_theorem6.Proof: true
+SingerLine.Counter.Q32_counterexample: 1110 constants in the statement's closure, 0 differ
+SingerLine.Counter.Q32_counterexample: axioms used by the proof in QuditCodes.T3_theorem6.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q32_counterexample: placeholder in QuditCodes.T3_theorem6.Statement uses sorryAx: true
+SingerLine.Counter.Q32_dmin_lt: type identical in QuditCodes.T3_theorem6.Statement and QuditCodes.T3_theorem6.Proof: true
+SingerLine.Counter.Q32_dmin_lt: 931 constants in the statement's closure, 0 differ
+SingerLine.Counter.Q32_dmin_lt: axioms used by the proof in QuditCodes.T3_theorem6.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q32_dmin_lt: placeholder in QuditCodes.T3_theorem6.Statement uses sorryAx: true
+SingerLine.Counter.Q33_counterexample: type identical in QuditCodes.T3_theorem6.Statement and QuditCodes.T3_theorem6.Proof: true
+SingerLine.Counter.Q33_counterexample: 1054 constants in the statement's closure, 0 differ
+SingerLine.Counter.Q33_counterexample: axioms used by the proof in QuditCodes.T3_theorem6.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q33_counterexample: placeholder in QuditCodes.T3_theorem6.Statement uses sorryAx: true
+SingerLine.Counter.Q33_dmin_lt: type identical in QuditCodes.T3_theorem6.Statement and QuditCodes.T3_theorem6.Proof: true
+SingerLine.Counter.Q33_dmin_lt: 943 constants in the statement's closure, 0 differ
+SingerLine.Counter.Q33_dmin_lt: axioms used by the proof in QuditCodes.T3_theorem6.Proof: #[Classical.choice, Quot.sound, propext]
+SingerLine.Counter.Q33_dmin_lt: placeholder in QuditCodes.T3_theorem6.Statement uses sorryAx: true
+RESULT: PASS
+real 15.18
+exit 0
+== lake env leanexport QuditCodes.T3_theorem6.Proof -- <the 4 theorems> ==
+real 6.34
+user 2.71
+sys 3.65
+exit 0; size 24763951 bytes
+== con-ron --verified ==
+con-ron: accepted 6292 declarations (--verified)
+real 10.16
+user 18.09
+sys 1.22
+exit 0
+== nanoda_bin (only propext, Classical.choice, Quot.sound permitted; unpermitted axioms a hard error) ==
+Checked 7062 declarations with no typechecker errors, 1 pretty printer errors: [
+    "Unable to print axioms",
+]
+real 20.44
+user 19.69
+sys 0.62
+exit 0
+
+finished Tue Dec 15 10:42:22 PST 2026

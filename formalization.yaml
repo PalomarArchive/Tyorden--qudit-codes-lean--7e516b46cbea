@@ -1,0 +1,228 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+# formalization.yaml v0.4 (https://github.com/mathlib-initiative/formalization.yaml)
+version: "v0.4"
+
+project:
+  name: "Qudit codes Q(p,2): four properties of E and Q give a logical operator of weight p+1, so d_min <= p+1; the properties checked for p = 3, 5, 7, 11, 13"
+  description: >-
+    Lean 4 proofs for the line bound of the author's note on the qudit stabilizer codes Q(p,2)
+    of Kulhandjian and Hanzo (arXiv:2610.02392, version 1), whose Conjecture 25 reads "For
+    prime p odd, d_min(Q(p,2)) <= p+1". The code has check matrix H = (A | M_Q A) over F_p,
+    with A and M_Q the circulant 0/1 matrices of two sets E and Q of Z_n. The first theorem:
+    for every prime p, every n >= 1 and all E, Q in Z_n with |E| = |Q| = p+1, every nonzero
+    difference occurring exactly once as a difference of two elements of E, and the count
+    N(m) of pairs (e, q) in E x Q with e + q = m never a positive multiple of p for m outside
+    E, the operator whose Z part and X part are both the indicator of the line L = -E
+    commutes with every row of H, is not in the row space of H, and has weight p+1; hence
+    d_min <= p+1. The second group of theorems: for explicit sets E and Q in Z_13, Z_31, Z_57,
+    Z_133 and Z_183 (p = 3, 5, 7, 11, 13) the four properties hold, checked by the kernel, and
+    so does the conclusion. Not in Lean: that the four properties hold for every odd prime
+    (a written proof in the note, read by AI agents), and that the explicit sets are the sets
+    of the source's construction (checked by programs). The note is computer-assisted and not
+    peer reviewed. No native_decide; only the axioms propext, Quot.sound and Classical.choice.
+  authors:
+    - "Tyler Satchel Orden"
+  responsible_maintainers:
+    - "Tyler Satchel Orden"
+  license: "MIT"
+  # Extra keys (allowed by the standard): identifiers for the author and the repository.
+  author_orcid: "https://orcid.org/0009-0004-9205-7422"
+  repository_url: "https://github.com/Tyorden/qudit-codes-lean"
+
+classification:
+  arxiv: ["quant-ph"]
+  msc2020: ["81P70", "94B05", "51E20", "68V15"]
+
+sources:
+  - title: "The line bound for the qudit codes Q(p,2): a proof of an upper bound, the distance of Q(7,2), and two corrections"
+    authors:
+      - "Tyler Satchel Orden"
+    id: "https://doi.org/10.5281/zenodo.25157582"
+    type: "paper"
+    location: "Version 1.1 (14 December 2026, https://doi.org/10.5281/zenodo.25180163): Section 3 (Theorem A and its proof); Section 6 (what is checked in Lean)"
+    relationship: "formalizes"
+    note: >-
+      Note by the author of this formalization, computer-assisted and not peer reviewed. The
+      Lean files formalize the implication from the four properties to the bound (the last
+      step of the proof of Theorem A, Section 3) and check the properties on explicit sets for five
+      primes. The written proof of the four properties for every odd prime, the identification
+      of the explicit sets with the sets of the construction, and the computer searches for
+      the lower bounds are outside Lean.
+    author_endorsement: "participated"
+  - title: "Singer-difference-set qudit stabilizer codes from non-degenerate quadrics in PG(d,q): construction, structural theorems, and Monte-Carlo performance"
+    authors:
+      - "M. Kulhandjian"
+      - "L. Hanzo"
+    id: "arXiv:2610.02392"
+    type: "paper"
+    location: "Version 1 (1 October 2026): the code Q(p,2) (check matrix H = (A | M_Q A), eq. (14)), Conjecture 25"
+    relationship: "background"
+    note: >-
+      The source of the codes and of Conjecture 25. The Lean definitions of the check matrix,
+      the commutation form, the centralizer, the stabilizer, the weight and d_min follow its
+      definitions; that comparison was made by reading, by AI agents, not by Lean.
+
+status:
+  scope: >-
+    Formalized and proved: SingerLine.line_logical and SingerLine.dmin_le (the implication
+    from the four properties to a logical operator of weight p+1 and to d_min <= p+1, for
+    every prime p and every n >= 1), and SingerLine.Inst.line_logical_p and
+    SingerLine.Inst.dmin_le_p for p = 3, 5, 7, 11, 13 on explicit sets. Also proved in the
+    repository, in separate files and not compared: a shift lemma and the conditional
+    statement "if every logical operator with qudit 0 in its support has weight at least 8,
+    then d_min = 8" for the explicit sets of p = 7; and logical operators of weight 3 and 2
+    in Q(3,2) and in the 40-qudit code Q(3,3). Not formalized: the four properties for every
+    odd prime; that the explicit sets are those of the source's construction; the computer
+    searches behind d_min(Q(7,2)) >= 8 and d_min(Q(11,2)) >= 8; the lower bound
+    d_min >= p+1 (Conjecture 27 of the source), which is open for p >= 11.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+  main_results:
+    - declaration: "SingerLine.line_logical"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.dmin_le"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.line_logical_3"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.dmin_le_3"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.line_logical_5"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.dmin_le_5"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.line_logical_7"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.dmin_le_7"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.line_logical_11"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.dmin_le_11"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.line_logical_13"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+    - declaration: "SingerLine.Inst.dmin_le_13"
+      file: "QuditCodes/T1_instances/Proof.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound", "Classical.choice"]
+      comparator_config: "comparator-qudit-codes.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude Opus 5.5 (Lean files, written proof, programs and checks)", "Claude Fable 5.2 (directing agent)", "Claude Opus 5.5 (assembly of this repository)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        AI-assisted, under the author's direction. Claude agents found the line operator by
+        computation, wrote the Lean files, the written proof and the programs, and separate
+        Claude agents reran the Lean files, compared the Lean definitions with those of the
+        source and read the written proof. The Lean files were checked with Lean 4.35.0 and
+        Mathlib v4.35.0 and deposited at Zenodo on 13 December 2026; this repository adds the
+        module-system header to each file, the registry files and the checks of
+        15 December 2026.
+      cost:
+        wall_time: "each file builds in under two minutes"
+        spend_usd: "subscription-based, not tracked"
+        hardware: "one laptop"
+      prompting_notes: >-
+        Prompt logs are not included. The Lean files were written to state the source's
+        definitions as printed and to check every finite fact with the kernel, with no sorry
+        and no native_decide.
+  spend_usd: "subscription-based, not tracked"
+  notes: >-
+    Claude (Anthropic), a large language model, assisted this work under my direction: Claude
+    agents found the results, wrote the proofs, the Lean files and the programs, and separate
+    Claude agents checked them; I take full responsibility for the result. No AI system is an
+    author.
+
+fidelity:
+  divergences: >-
+    A Pauli operator up to phase is a pair (a, b) of vectors over ZMod p indexed by ZMod n,
+    Z part first; the commutation form is a.b' - b.a'. The centralizer is the set of operators
+    whose form with every row of (A | M_Q A) is 0, the stabilizer is the row space, a logical
+    operator is in the centralizer and not in the stabilizer, and the weight counts the qudits
+    where a or b is nonzero. d_min is defined as an infimum of a set of natural numbers, so it
+    would be 0 if no logical operator existed; every upper bound here comes with an explicit
+    logical operator (the line operator), so this does not make the bounds trivial. The
+    general theorem is stated for every prime p, which includes p = 2; the source's
+    conjecture is for odd primes. The explicit sets for p >= 5 are built from one fixed
+    primitive cubic; for p = 3 they are the sets of Section 2 of the note. That
+    these sets define the source's codes Q(p,2) is checked by programs, not by Lean.
+
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "Claude Opus 5.5 (Anthropic), 13 December 2026: a separate agent that wrote its own programs from the source before reading the Lean files reran the Lean files, compared the Lean definitions with those of the source and read the written proof line by line"
+  notes: >-
+    Reviewed by AI systems only. No person has refereed the note or compared the Lean
+    definitions with the source.
+
+alignment:
+  namespace: "SingerLine"
+  statements:
+    - source: "Proof of Theorem A, last step: under the four properties the line operator is a logical operator of weight p+1"
+      lean: "SingerLine.line_logical"
+      module: "QuditCodes.T1_instances.Proof"
+      status: "proved"
+      note: "Same text in QuditCodes/T1_general/Proof.lean."
+    - source: "Theorem A under the four properties: d_min <= p+1"
+      lean: "SingerLine.dmin_le"
+      module: "QuditCodes.T1_instances.Proof"
+      status: "proved"
+    - source: "The four properties and the bound on explicit sets, p = 3, 5, 7, 11, 13 (Section 6 of the note; the entries Lean in Table 1 for p = 3, 5, 7, 11)"
+      lean: "SingerLine.Inst.line_logical_3, SingerLine.Inst.dmin_le_3, SingerLine.Inst.line_logical_5, SingerLine.Inst.dmin_le_5, SingerLine.Inst.line_logical_7, SingerLine.Inst.dmin_le_7, SingerLine.Inst.line_logical_11, SingerLine.Inst.dmin_le_11, SingerLine.Inst.line_logical_13, SingerLine.Inst.dmin_le_13"
+      module: "QuditCodes.T1_instances.Proof"
+      status: "proved"
+    - source: "Definitions of Section 2 of the note (the source's eq. (3) and eq. (14))"
+      lean: "SingerLine.circ, SingerLine.Hz, SingerLine.Hx, SingerLine.Pauli, SingerLine.symp, SingerLine.gen, SingerLine.centralizer, SingerLine.stabilizer, SingerLine.weight, SingerLine.IsLogical, SingerLine.dmin, SingerLine.N, SingerLine.indL, SingerLine.lineOp"
+      module: "QuditCodes.T1_instances.Proof"
+      status: "other"
+      note: "Definitions, repeated word for word in Challenge.lean."
+
+acknowledgements: >-
+  Lean 4 and Mathlib.

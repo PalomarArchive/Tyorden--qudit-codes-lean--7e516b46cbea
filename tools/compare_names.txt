@@ -1,0 +1,1 @@
+SingerLine.line_logical SingerLine.dmin_le SingerLine.Inst.line_logical_3 SingerLine.Inst.dmin_le_3 SingerLine.Inst.line_logical_5 SingerLine.Inst.dmin_le_5 SingerLine.Inst.line_logical_7 SingerLine.Inst.dmin_le_7 SingerLine.Inst.line_logical_11 SingerLine.Inst.dmin_le_11 SingerLine.Inst.line_logical_13 SingerLine.Inst.dmin_le_13

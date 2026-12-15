@@ -1,0 +1,123 @@
+== lake build (ulimit -t 7200; nice -n 10), clean .lake/build; started Tue Dec 15 10:32:02 PST 2026
+lean: Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+⚠ [9047/9059] Built QuditCodes.T1_general.Statement (32s)
+warning: QuditCodes/T1_general/Statement.lean:62:8: declaration uses `sorry`
+warning: QuditCodes/T1_general/Statement.lean:67:8: declaration uses `sorry`
+⚠ [9048/9059] Built QuditCodes.T2_shift.Statement (33s)
+warning: QuditCodes/T2_shift/Statement.lean:64:6: declaration uses `sorry`
+warning: QuditCodes/T2_shift/Statement.lean:66:6: declaration uses `sorry`
+warning: QuditCodes/T2_shift/Statement.lean:67:8: declaration uses `sorry`
+warning: QuditCodes/T2_shift/Statement.lean:74:8: declaration uses `sorry`
+⚠ [9049/9059] Built QuditCodes.T3_theorem6.Statement (33s)
+warning: QuditCodes/T3_theorem6/Statement.lean:68:8: declaration uses `sorry`
+warning: QuditCodes/T3_theorem6/Statement.lean:69:8: declaration uses `sorry`
+warning: QuditCodes/T3_theorem6/Statement.lean:70:8: declaration uses `sorry`
+warning: QuditCodes/T3_theorem6/Statement.lean:71:8: declaration uses `sorry`
+⚠ [9050/9059] Built Challenge (33s)
+warning: Challenge.lean:79:8: declaration uses `sorry`
+warning: Challenge.lean:84:8: declaration uses `sorry`
+warning: Challenge.lean:95:8: declaration uses `sorry`
+warning: Challenge.lean:96:8: declaration uses `sorry`
+warning: Challenge.lean:100:8: declaration uses `sorry`
+warning: Challenge.lean:101:8: declaration uses `sorry`
+warning: Challenge.lean:105:8: declaration uses `sorry`
+warning: Challenge.lean:106:8: declaration uses `sorry`
+warning: Challenge.lean:110:8: declaration uses `sorry`
+warning: Challenge.lean:111:8: declaration uses `sorry`
+warning: Challenge.lean:115:8: declaration uses `sorry`
+warning: Challenge.lean:116:8: declaration uses `sorry`
+⚠ [9052/9059] Built QuditCodes.T1_instances.Statement (34s)
+warning: QuditCodes/T1_instances/Statement.lean:68:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:69:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:73:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:74:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:78:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:79:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:83:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:84:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:88:8: declaration uses `sorry`
+warning: QuditCodes/T1_instances/Statement.lean:89:8: declaration uses `sorry`
+⚠ [9053/9059] Built QuditCodes.T1_general.Proof (34s)
+warning: QuditCodes/T1_general/Proof.lean:153:68: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuditCodes/T1_general/Proof.lean:195:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: QuditCodes/T1_general/Proof.lean:202:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: QuditCodes/T1_general/Proof.lean:252:0: 'SingerLine.line_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_general/Proof.lean:253:0: 'SingerLine.dmin_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9054/9059] Built QuditCodes.T2_shift.Proof (35s)
+warning: QuditCodes/T2_shift/Proof.lean:154:68: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuditCodes/T2_shift/Proof.lean:259:0: automatically included section variable(s) unused in theorem `SingerLine.circ_shift`:
+  [NeZero n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: QuditCodes/T2_shift/Proof.lean:383:0: 'SingerLine.rooted_suffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T2_shift/Proof.lean:384:0: 'SingerLine.Inst.dmin_Q72_eq_8_of_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9055/9059] Built QuditCodes.T1_instances.Proof (52s)
+warning: QuditCodes/T1_instances/Proof.lean:154:68: This simp argument is unused:
+  h2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: QuditCodes/T1_instances/Proof.lean:196:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: QuditCodes/T1_instances/Proof.lean:203:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: QuditCodes/T1_instances/Proof.lean:323:0: 'SingerLine.line_logical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:324:0: 'SingerLine.Inst.dmin_le_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:325:0: 'SingerLine.Inst.line_logical_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:326:0: 'SingerLine.Inst.dmin_le_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:327:0: 'SingerLine.Inst.line_logical_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:328:0: 'SingerLine.Inst.dmin_le_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:329:0: 'SingerLine.Inst.line_logical_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:330:0: 'SingerLine.Inst.dmin_le_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:331:0: 'SingerLine.Inst.line_logical_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:332:0: 'SingerLine.Inst.dmin_le_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T1_instances/Proof.lean:333:0: 'SingerLine.Inst.line_logical_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9056/9059] Built Solution (8.3s)
+ℹ [9058/9059] Built QuditCodes.T3_theorem6.Proof (96s)
+info: QuditCodes/T3_theorem6/Proof.lean:124:0: 'SingerLine.Counter.Q32_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T3_theorem6/Proof.lean:125:0: 'SingerLine.Counter.Q32_dmin_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T3_theorem6/Proof.lean:126:0: 'SingerLine.Counter.Q33_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: QuditCodes/T3_theorem6/Proof.lean:127:0: 'SingerLine.Counter.Q33_dmin_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9059 jobs).
+real 112.12
+user 106.62
+sys 82.78
+exit 0; finished Tue Dec 15 10:34:00 PST 2026

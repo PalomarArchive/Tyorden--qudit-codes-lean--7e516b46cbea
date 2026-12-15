@@ -1,0 +1,29 @@
+name = "qudit_codes_lean"
+version = "0.1.0"
+defaultTargets = ["QuditCodes", "Challenge", "Solution"]
+
+# Mathlib v4.35.0, the version the Zenodo record states.
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+# The eight Lean files of the Zenodo record, each a module of its own. Each Proof file repeats the
+# definitions of the namespace SingerLine, as in the record, where each file is checked on its own;
+# so no module imports two of them, and there is no root module that imports them all.
+[[lean_lib]]
+name = "QuditCodes"
+roots = [
+  "QuditCodes.T1_general.Statement", "QuditCodes.T1_general.Proof",
+  "QuditCodes.T1_instances.Statement", "QuditCodes.T1_instances.Proof",
+  "QuditCodes.T2_shift.Statement", "QuditCodes.T2_shift.Proof",
+  "QuditCodes.T3_theorem6.Statement", "QuditCodes.T3_theorem6.Proof",
+]
+
+# The registry pair named in comparator-qudit-codes.json: the statements alone, with `sorry`,
+# and the module that connects them to the proofs (QuditCodes/T1_instances/Proof.lean).
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

@@ -1,0 +1,113 @@
+Lean files of the Zenodo record and their copies in this repository (written Tue Dec 15 10:40:43 PST 2026)
+Zenodo file: lean_programs_runs.zip (version 1.1, 10.5281/zenodo.25180163), MD5 d50d81b8ab07532f4211ec994208e09c (the checksum Zenodo lists for it; the same MD5 was computed for the local copy of the deposited file)
+
+== qudit/lean/T1_general/Statement.lean  ->  QuditCodes/T1_general/Statement.lean
+sha256 as deposited:      de99771adac884c1f4038bbc546b413a9e9436be0dbbfb3660fada6bcd1ef22e
+sha256 in this repository: 528fc9c911ec1e5c8ff935793aa7ec603fcd6f009489d42ca345d6caef4e38c2
+diff (deposited file, then this repository's file):
+  5c5
+  < import Mathlib
+  ---
+  > module
+  6a7,10
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
+== qudit/lean/T1_general/Proof.lean  ->  QuditCodes/T1_general/Proof.lean
+sha256 as deposited:      d1f1bc922896041bbcdcfb1f6b0cf49c48d0536f51e4aa487fef51802153d2df
+sha256 in this repository: 8c2b79c27970e716e870882fdaa248401a481b23803d6ee645e946e0f26d1acd
+diff (deposited file, then this repository's file):
+  14c14
+  < import Mathlib
+  ---
+  > module
+  15a16,19
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
+== qudit/lean/T1_instances/Statement.lean  ->  QuditCodes/T1_instances/Statement.lean
+sha256 as deposited:      9e6d4634bbae843e60b0cb1947a09d6cc5fa3ace88c49c195e12cb82c2f9f4de
+sha256 in this repository: cce3f19ca5e0f333855e312093448a08cdf55ee3dd852fe8311e250eba4aaf8b
+diff (deposited file, then this repository's file):
+  5c5
+  < import Mathlib
+  ---
+  > module
+  6a7,10
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
+== qudit/lean/T1_instances/Proof.lean  ->  QuditCodes/T1_instances/Proof.lean
+sha256 as deposited:      4e7080108d37892ec7ab5ac668ed15a4b75104bc230087448718f3362f3fb918
+sha256 in this repository: f9acc36e555db909eaeb6876a5a4daaa69fd5c4759a186518c47144e7c0fb5ba
+diff (deposited file, then this repository's file):
+  15c15,19
+  < import Mathlib
+  ---
+  > module
+  > 
+  > public import Mathlib
+  > 
+  > @[expose] public section
+
+== qudit/lean/T2_shift/Statement.lean  ->  QuditCodes/T2_shift/Statement.lean
+sha256 as deposited:      80dec9b8853277af52f816cd385830574b306ca52755e7251c7de697f8a72e1e
+sha256 in this repository: e933d0c67f94aebb16f8a6b9b9ad0d552b23e3c984d08ea6aeb28837b8d0dc92
+diff (deposited file, then this repository's file):
+  5c5
+  < import Mathlib
+  ---
+  > module
+  6a7,10
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
+== qudit/lean/T2_shift/Proof.lean  ->  QuditCodes/T2_shift/Proof.lean
+sha256 as deposited:      c9243368fc25086a57aa690d7fd10dd54533f127e3f519fe7751a8174f80298e
+sha256 in this repository: 30fd3eb5e38193cf8389f8998a0a056485f9c95dfd99c0d1d0f3b4d6a4db962a
+diff (deposited file, then this repository's file):
+  15c15,19
+  < import Mathlib
+  ---
+  > module
+  > 
+  > public import Mathlib
+  > 
+  > @[expose] public section
+
+== qudit/lean/T3_theorem6/Statement.lean  ->  QuditCodes/T3_theorem6/Statement.lean
+sha256 as deposited:      94076b633ece802d6518ba1abbe037466f121a0297812822b36824a91c8a6b18
+sha256 in this repository: 8a497e88a8236778ecda7d15ada54b1a5531f6822b506430f018877dcab964d8
+diff (deposited file, then this repository's file):
+  5c5
+  < import Mathlib
+  ---
+  > module
+  6a7,10
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
+== qudit/lean/T3_theorem6/Proof.lean  ->  QuditCodes/T3_theorem6/Proof.lean
+sha256 as deposited:      767fdfd318d4ef33edf3eb4bc2964f6e3c1faf53cf4c3825141489393c572928
+sha256 in this repository: 5525410b71e01e8b369b3a833a5c151c2eb83adf376e296dba1846badfc798f2
+diff (deposited file, then this repository's file):
+  11c11
+  < import Mathlib
+  ---
+  > module
+  12a13,16
+  > public import Mathlib
+  > 
+  > @[expose] public section
+  > 
+
